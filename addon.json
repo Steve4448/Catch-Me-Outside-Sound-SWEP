@@ -1,0 +1,11 @@
+{
+	"title"		:	"Catch me outside, how 'bout dat",
+	"type"		:	"weapon",
+	"tags"		:	["fun"],
+	"ignore"	:	[
+		"*.png",
+		"*.jpg",
+		"*.smd",
+		"*.qc"
+	]
+}
